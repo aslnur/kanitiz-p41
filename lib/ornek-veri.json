@@ -1,0 +1,1580 @@
+{
+ "sorular": [
+  {
+   "kod": "S01",
+   "konu": "Enerji",
+   "metin": "Yıllık elektrik tüketiminizi kaydediyor musunuz?",
+   "kanit": "Elektrik tüketim dökümü"
+  },
+  {
+   "kod": "S02",
+   "konu": "Enerji",
+   "metin": "Yenilenebilir kaynaktan enerji kullanıyor musunuz?",
+   "kanit": "Güneş paneli üretim kaydı"
+  },
+  {
+   "kod": "S03",
+   "konu": "Karbon",
+   "metin": "Son yıl için sera gazı emisyonunuzu hesapladınız mı?",
+   "kanit": "Emisyon hesap tablosu"
+  },
+  {
+   "kod": "S04",
+   "konu": "Karbon",
+   "metin": "Emisyon azaltma hedefiniz var mı?",
+   "kanit": "Emisyon azaltma hedefi"
+  },
+  {
+   "kod": "S05",
+   "konu": "Atık",
+   "metin": "Atıklarınızı türüne göre ayrı topluyor musunuz?",
+   "kanit": "Atık kayıt formu"
+  },
+  {
+   "kod": "S06",
+   "konu": "Atık",
+   "metin": "Atıklarınızı yetkili bir firmaya teslim ediyor musunuz?",
+   "kanit": "Atık teslim belgesi"
+  },
+  {
+   "kod": "S07",
+   "konu": "Su",
+   "metin": "Yıllık su tüketiminizi kaydediyor musunuz?",
+   "kanit": "Su tüketim dökümü"
+  },
+  {
+   "kod": "S08",
+   "konu": "Su",
+   "metin": "Su tüketimini azaltan bir uygulamanız var mı?",
+   "kanit": "Su tasarrufu uygulama raporu"
+  },
+  {
+   "kod": "S09",
+   "konu": "Genel",
+   "metin": "Yazılı bir çevre politikanız var mı?",
+   "kanit": "Çevre politikası"
+  },
+  {
+   "kod": "S10",
+   "konu": "Genel",
+   "metin": "Çalışanlara çevre eğitimi veriyor musunuz?",
+   "kanit": "Eğitim katılım kaydı (karartılmış)"
+  }
+ ],
+ "kurumlar": [
+  {
+   "id": "alici",
+   "ad": "Örnek Alıcı Sanayi A.Ş.",
+   "sehir": "Konya",
+   "ulke": "Türkiye",
+   "pilot": "A",
+   "aciklama": "Alıcı firma"
+  },
+  {
+   "id": "metal",
+   "ad": "Örnek Metal A.Ş.",
+   "sehir": "Konya",
+   "ulke": "Türkiye",
+   "pilot": "A",
+   "aciklama": "Belgeleri tam tedarikçi"
+  },
+  {
+   "id": "ambalaj",
+   "ad": "Örnek Ambalaj Ltd.",
+   "sehir": "Konya",
+   "ulke": "Türkiye",
+   "pilot": "A",
+   "aciklama": "Belgeleri eksik tedarikçi"
+  },
+  {
+   "id": "elektrik",
+   "ad": "Örnek Elektrik Ltd.",
+   "sehir": "Konya",
+   "ulke": "Türkiye",
+   "pilot": "A",
+   "aciklama": "Süresi dolmuş belgesi olan tedarikçi"
+  },
+  {
+   "id": "plastica",
+   "ad": "Esempio Plastica S.r.l.",
+   "sehir": "Bologna",
+   "ulke": "İtalya",
+   "pilot": "B",
+   "aciklama": "Belge sürümü değişen tedarikçi"
+  },
+  {
+   "id": "tessile",
+   "ad": "Esempio Tessile S.r.l.",
+   "sehir": "Bologna",
+   "ulke": "İtalya",
+   "pilot": "B",
+   "aciklama": "İncelemesi süren tedarikçi"
+  }
+ ],
+ "anketler": [
+  {
+   "id": "metal-2026",
+   "tedarikciId": "metal",
+   "donem": "2026",
+   "durum": "Teslim edildi"
+  },
+  {
+   "id": "ambalaj-2026",
+   "tedarikciId": "ambalaj",
+   "donem": "2026",
+   "durum": "Teslim edildi"
+  },
+  {
+   "id": "elektrik-2026",
+   "tedarikciId": "elektrik",
+   "donem": "2026",
+   "durum": "Teslim edildi"
+  },
+  {
+   "id": "plastica-2026",
+   "tedarikciId": "plastica",
+   "donem": "2026",
+   "durum": "Teslim edildi"
+  },
+  {
+   "id": "tessile-2026",
+   "tedarikciId": "tessile",
+   "donem": "2026",
+   "durum": "Teslim edildi"
+  }
+ ],
+ "beyanlar": [
+  {
+   "id": "metal-2026-S01",
+   "anketId": "metal-2026",
+   "soruKodu": "S01",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s01",
+   "surumNo": 1
+  },
+  {
+   "id": "metal-2026-S02",
+   "anketId": "metal-2026",
+   "soruKodu": "S02",
+   "yanit": "Hayır",
+   "durum": "Hayır beyanı",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "metal-2026-S03",
+   "anketId": "metal-2026",
+   "soruKodu": "S03",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s03",
+   "surumNo": 1
+  },
+  {
+   "id": "metal-2026-S04",
+   "anketId": "metal-2026",
+   "soruKodu": "S04",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s04",
+   "surumNo": 1
+  },
+  {
+   "id": "metal-2026-S05",
+   "anketId": "metal-2026",
+   "soruKodu": "S05",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s05",
+   "surumNo": 1
+  },
+  {
+   "id": "metal-2026-S06",
+   "anketId": "metal-2026",
+   "soruKodu": "S06",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s06",
+   "surumNo": 1
+  },
+  {
+   "id": "metal-2026-S07",
+   "anketId": "metal-2026",
+   "soruKodu": "S07",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s07",
+   "surumNo": 1
+  },
+  {
+   "id": "metal-2026-S08",
+   "anketId": "metal-2026",
+   "soruKodu": "S08",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s08",
+   "surumNo": 1
+  },
+  {
+   "id": "metal-2026-S09",
+   "anketId": "metal-2026",
+   "soruKodu": "S09",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s09",
+   "surumNo": 1
+  },
+  {
+   "id": "metal-2026-S10",
+   "anketId": "metal-2026",
+   "soruKodu": "S10",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "metal-s10",
+   "surumNo": 1
+  },
+  {
+   "id": "ambalaj-2026-S01",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S01",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "ambalaj-s01",
+   "surumNo": 1
+  },
+  {
+   "id": "ambalaj-2026-S02",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S02",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "ambalaj-s02",
+   "surumNo": 1
+  },
+  {
+   "id": "ambalaj-2026-S03",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S03",
+   "yanit": "Hayır",
+   "durum": "Hayır beyanı",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "ambalaj-2026-S04",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S04",
+   "yanit": "Hayır",
+   "durum": "Hayır beyanı",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "ambalaj-2026-S05",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S05",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "ambalaj-s05",
+   "surumNo": 1
+  },
+  {
+   "id": "ambalaj-2026-S06",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S06",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "ambalaj-2026-S07",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S07",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "ambalaj-s07",
+   "surumNo": 1
+  },
+  {
+   "id": "ambalaj-2026-S08",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S08",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "ambalaj-s08",
+   "surumNo": 1
+  },
+  {
+   "id": "ambalaj-2026-S09",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S09",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "ambalaj-s09",
+   "surumNo": 1
+  },
+  {
+   "id": "ambalaj-2026-S10",
+   "anketId": "ambalaj-2026",
+   "soruKodu": "S10",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "elektrik-2026-S01",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S01",
+   "yanit": "Evet",
+   "durum": "Geri gönderildi",
+   "belgeId": "elektrik-s01",
+   "surumNo": 1
+  },
+  {
+   "id": "elektrik-2026-S02",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S02",
+   "yanit": "Hayır",
+   "durum": "Hayır beyanı",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "elektrik-2026-S03",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S03",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "elektrik-s03",
+   "surumNo": 1
+  },
+  {
+   "id": "elektrik-2026-S04",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S04",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "elektrik-s04",
+   "surumNo": 1
+  },
+  {
+   "id": "elektrik-2026-S05",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S05",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "elektrik-s05",
+   "surumNo": 1
+  },
+  {
+   "id": "elektrik-2026-S06",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S06",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "elektrik-s06",
+   "surumNo": 1
+  },
+  {
+   "id": "elektrik-2026-S07",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S07",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "elektrik-s07",
+   "surumNo": 1
+  },
+  {
+   "id": "elektrik-2026-S08",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S08",
+   "yanit": "Hayır",
+   "durum": "Hayır beyanı",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "elektrik-2026-S09",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S09",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "elektrik-s09",
+   "surumNo": 1
+  },
+  {
+   "id": "elektrik-2026-S10",
+   "anketId": "elektrik-2026",
+   "soruKodu": "S10",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "elektrik-s10",
+   "surumNo": 1
+  },
+  {
+   "id": "plastica-2026-S01",
+   "anketId": "plastica-2026",
+   "soruKodu": "S01",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "plastica-s01",
+   "surumNo": 1
+  },
+  {
+   "id": "plastica-2026-S02",
+   "anketId": "plastica-2026",
+   "soruKodu": "S02",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "plastica-s02",
+   "surumNo": 1
+  },
+  {
+   "id": "plastica-2026-S03",
+   "anketId": "plastica-2026",
+   "soruKodu": "S03",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "plastica-s03",
+   "surumNo": 1
+  },
+  {
+   "id": "plastica-2026-S04",
+   "anketId": "plastica-2026",
+   "soruKodu": "S04",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "plastica-s04",
+   "surumNo": 1
+  },
+  {
+   "id": "plastica-2026-S05",
+   "anketId": "plastica-2026",
+   "soruKodu": "S05",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "plastica-s05",
+   "surumNo": 2
+  },
+  {
+   "id": "plastica-2026-S06",
+   "anketId": "plastica-2026",
+   "soruKodu": "S06",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "plastica-s06",
+   "surumNo": 1
+  },
+  {
+   "id": "plastica-2026-S07",
+   "anketId": "plastica-2026",
+   "soruKodu": "S07",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": "plastica-s07",
+   "surumNo": 2
+  },
+  {
+   "id": "plastica-2026-S08",
+   "anketId": "plastica-2026",
+   "soruKodu": "S08",
+   "yanit": "Hayır",
+   "durum": "Hayır beyanı",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "plastica-2026-S09",
+   "anketId": "plastica-2026",
+   "soruKodu": "S09",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "plastica-s09",
+   "surumNo": 1
+  },
+  {
+   "id": "plastica-2026-S10",
+   "anketId": "plastica-2026",
+   "soruKodu": "S10",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "plastica-s10",
+   "surumNo": 1
+  },
+  {
+   "id": "tessile-2026-S01",
+   "anketId": "tessile-2026",
+   "soruKodu": "S01",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "tessile-s01",
+   "surumNo": 1
+  },
+  {
+   "id": "tessile-2026-S02",
+   "anketId": "tessile-2026",
+   "soruKodu": "S02",
+   "yanit": "Hayır",
+   "durum": "Hayır beyanı",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "tessile-2026-S03",
+   "anketId": "tessile-2026",
+   "soruKodu": "S03",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": "tessile-s03",
+   "surumNo": 1
+  },
+  {
+   "id": "tessile-2026-S04",
+   "anketId": "tessile-2026",
+   "soruKodu": "S04",
+   "yanit": "Hayır",
+   "durum": "Hayır beyanı",
+   "belgeId": null,
+   "surumNo": null
+  },
+  {
+   "id": "tessile-2026-S05",
+   "anketId": "tessile-2026",
+   "soruKodu": "S05",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": "tessile-s05",
+   "surumNo": 1
+  },
+  {
+   "id": "tessile-2026-S06",
+   "anketId": "tessile-2026",
+   "soruKodu": "S06",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": "tessile-s06",
+   "surumNo": 1
+  },
+  {
+   "id": "tessile-2026-S07",
+   "anketId": "tessile-2026",
+   "soruKodu": "S07",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": "tessile-s07",
+   "surumNo": 1
+  },
+  {
+   "id": "tessile-2026-S08",
+   "anketId": "tessile-2026",
+   "soruKodu": "S08",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": "tessile-s08",
+   "surumNo": 1
+  },
+  {
+   "id": "tessile-2026-S09",
+   "anketId": "tessile-2026",
+   "soruKodu": "S09",
+   "yanit": "Evet",
+   "durum": "Onaylandı",
+   "belgeId": "tessile-s09",
+   "surumNo": 1
+  },
+  {
+   "id": "tessile-2026-S10",
+   "anketId": "tessile-2026",
+   "soruKodu": "S10",
+   "yanit": "Evet",
+   "durum": "İncelemede",
+   "belgeId": "tessile-s10",
+   "surumNo": 1
+  }
+ ],
+ "belgeler": [
+  {
+   "id": "metal-s01",
+   "kurumId": "metal",
+   "tur": "Elektrik tüketim dökümü",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s01-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "bdb0c98a77b5a4ed3177854d9419d4b488893c05255edb126e137c97137417f3",
+     "boyut": 46162,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "metal-s03",
+   "kurumId": "metal",
+   "tur": "Emisyon hesap tablosu",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s03-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "80b3730530e415d06ee4cdaf10ee3baa88f0a4ff7c912cc8ca8ab912103b9a10",
+     "boyut": 46038,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "metal-s04",
+   "kurumId": "metal",
+   "tur": "Emisyon azaltma hedefi",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s04-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "6012678e089d4ef26ec87a0a7ba0785f681b86bb81369c51d0ab9a308e05e1a2",
+     "boyut": 45693,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "metal-s05",
+   "kurumId": "metal",
+   "tur": "Atık kayıt formu",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s05-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "cd24495245fd5094623014a5e4cf8f62d6ecc4f890a5a72bc2c7d95abe60c507",
+     "boyut": 46090,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "metal-s06",
+   "kurumId": "metal",
+   "tur": "Atık teslim belgesi",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s06-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "2c269836f954e611cf2cf9ab29194c5e8bdea3c89202a5f8f6c36cbcfe21f10c",
+     "boyut": 46106,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "metal-s07",
+   "kurumId": "metal",
+   "tur": "Su tüketim dökümü",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s07-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "8ab44773a94430c7ca3da3422383c2737c85fb903523450f639f2fdbd39b9551",
+     "boyut": 46283,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "metal-s08",
+   "kurumId": "metal",
+   "tur": "Su tasarrufu uygulama raporu",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s08-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "60b23ea591310d5842fc3207518833d10dda08472da0649f636db640d43ec34e",
+     "boyut": 45792,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "metal-s09",
+   "kurumId": "metal",
+   "tur": "Çevre politikası",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s09-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "8b5f9bcc70910f0498992d46bb41c7d6c04139b782bd65b8b3cb5c868340e898",
+     "boyut": 45694,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "metal-s10",
+   "kurumId": "metal",
+   "tur": "Eğitim katılım kaydı (karartılmış)",
+   "duzenleyen": "Örnek Metal A.Ş.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "metal-s10-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "5a90b425fd57d36a6ced7082fe40cf75eb1d0313f0382c4491bb8f6baa2eb890",
+     "boyut": 45939,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ambalaj-s01",
+   "kurumId": "ambalaj",
+   "tur": "Elektrik tüketim dökümü",
+   "duzenleyen": "Örnek Ambalaj Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "ambalaj-s01-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "a3f8f4ad5ddaba290fcae6dd84b3713df013eb345519c1d2d38f13087cb26acc",
+     "boyut": 45987,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ambalaj-s02",
+   "kurumId": "ambalaj",
+   "tur": "Güneş paneli üretim kaydı",
+   "duzenleyen": "Örnek Ambalaj Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "ambalaj-s02-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "3877d84beb368bf427cba420cc39580601d6f2ecc60a9acf5b5660fc7c8782b8",
+     "boyut": 46181,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ambalaj-s05",
+   "kurumId": "ambalaj",
+   "tur": "Atık kayıt formu",
+   "duzenleyen": "Örnek Ambalaj Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "ambalaj-s05-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "78505305f1ee4f9bdff1f1f01d0af113ae3baeada07cf7b4722bf73dabac95b0",
+     "boyut": 45951,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ambalaj-s07",
+   "kurumId": "ambalaj",
+   "tur": "Su tüketim dökümü",
+   "duzenleyen": "Örnek Ambalaj Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "ambalaj-s07-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "bdcf7290ad74086bdc8a0ac77c6a08c67c1017ee52c71e13a40a06607a18cf0f",
+     "boyut": 46133,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ambalaj-s08",
+   "kurumId": "ambalaj",
+   "tur": "Su tasarrufu uygulama raporu",
+   "duzenleyen": "Örnek Ambalaj Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "ambalaj-s08-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "8bfcc3d89b283bd47d54e8fd5586448d137f8eb0788fa83ac9765dfc5cf808c3",
+     "boyut": 45576,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ambalaj-s09",
+   "kurumId": "ambalaj",
+   "tur": "Çevre politikası",
+   "duzenleyen": "Örnek Ambalaj Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "ambalaj-s09-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "bea8e1d95df6a4bb99141f6deed9b5e3f8f22f313994db12faad040f11322d21",
+     "boyut": 45528,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "elektrik-s01",
+   "kurumId": "elektrik",
+   "tur": "Elektrik tüketim dökümü",
+   "duzenleyen": "Örnek Elektrik Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "elektrik-s01-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "3cd6d8ce1169ee8182c0e48923f5ad72f2287a09dc78ff8b2f7a8450a7e06945",
+     "boyut": 45974,
+     "duzenlemeTarihi": "2025-06-30",
+     "gecerlilik": "2026-06-30"
+    }
+   ]
+  },
+  {
+   "id": "elektrik-s03",
+   "kurumId": "elektrik",
+   "tur": "Emisyon hesap tablosu",
+   "duzenleyen": "Örnek Elektrik Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "elektrik-s03-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "d4be5d45f6473a2fe7a232490e488c5c50b3dde28f42523f3d7265f698459f25",
+     "boyut": 45886,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "elektrik-s04",
+   "kurumId": "elektrik",
+   "tur": "Emisyon azaltma hedefi",
+   "duzenleyen": "Örnek Elektrik Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "elektrik-s04-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "9931b31849d9c3eb079956b758c2b1e6ec48f6495b5315e95fed7dd6b77ab233",
+     "boyut": 45499,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "elektrik-s05",
+   "kurumId": "elektrik",
+   "tur": "Atık kayıt formu",
+   "duzenleyen": "Örnek Elektrik Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "elektrik-s05-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "8678d39808d550144ecacca3e9910df021dedd1e31f264fc727ff1e51e5e2586",
+     "boyut": 45949,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "elektrik-s06",
+   "kurumId": "elektrik",
+   "tur": "Atık teslim belgesi",
+   "duzenleyen": "Örnek Elektrik Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "elektrik-s06-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "b4c9e52f2bdaa7bcdb88b24f57f26998af0844a79f29893882d605a3bb3faba5",
+     "boyut": 45947,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "elektrik-s07",
+   "kurumId": "elektrik",
+   "tur": "Su tüketim dökümü",
+   "duzenleyen": "Örnek Elektrik Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "elektrik-s07-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "c4d64a6fe4861fd45e7f9b3bc7d68656943ad581637ad184306e5f75d6f61690",
+     "boyut": 46125,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "elektrik-s09",
+   "kurumId": "elektrik",
+   "tur": "Çevre politikası",
+   "duzenleyen": "Örnek Elektrik Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "elektrik-s09-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "70a5dc9ea1e06af788a36db53ec2ede19489d22f86c747107098afe7aa27d1e1",
+     "boyut": 45528,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "elektrik-s10",
+   "kurumId": "elektrik",
+   "tur": "Eğitim katılım kaydı (karartılmış)",
+   "duzenleyen": "Örnek Elektrik Ltd.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "elektrik-s10-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "765663e38307c9b40b2e26a22ed4cd77ef5999c9c7f7fa66a400756699d3e7a8",
+     "boyut": 45934,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s01",
+   "kurumId": "plastica",
+   "tur": "Elektrik tüketim dökümü",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s01-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "3e91a8958ee21a81dc26c7d5857d382d207e9180043c5c1d16c6e6b2ab62cc50",
+     "boyut": 45887,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s02",
+   "kurumId": "plastica",
+   "tur": "Güneş paneli üretim kaydı",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s02-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "b12def10af1de7470b1048b2007b5b9d131d8586d7d306036b0185a49952985a",
+     "boyut": 46111,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s03",
+   "kurumId": "plastica",
+   "tur": "Emisyon hesap tablosu",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s03-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "ed454d0d2d703449a77869ec966ccdaa37609d0344a0222c5c564fc199a43a40",
+     "boyut": 45781,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s04",
+   "kurumId": "plastica",
+   "tur": "Emisyon azaltma hedefi",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s04-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "688b111c6571934dbb63bf80722af96900daeb2941fcc6b70c73860c4c2a6d7d",
+     "boyut": 45394,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s05",
+   "kurumId": "plastica",
+   "tur": "Atık kayıt formu",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s05-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "559e959064ec89396e632d5784df7742d163b3269373e1187b846b0be635e788",
+     "boyut": 45546,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    },
+    {
+     "no": 2,
+     "dosyaAdi": "plastica-s05-v2.pdf",
+     "kaynak": "ornek",
+     "sha256": "266f87c5e74a748c2e430c2f0d61ca6dcfb33690c286fab829fb82a96c5d053f",
+     "boyut": 45920,
+     "duzenlemeTarihi": "2026-12-04",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s06",
+   "kurumId": "plastica",
+   "tur": "Atık teslim belgesi",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s06-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "47ec8d6136acb44d6dbfaf916ab51330456f05ac140bcd9d0c38fe798a6d8805",
+     "boyut": 45848,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s07",
+   "kurumId": "plastica",
+   "tur": "Su tüketim dökümü",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s07-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "f0ea6e6989ab604268ead718d0b574cb93395b67a26b6a20ea7e118a6faa26e0",
+     "boyut": 45740,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    },
+    {
+     "no": 2,
+     "dosyaAdi": "plastica-s07-v2.pdf",
+     "kaynak": "ornek",
+     "sha256": "686e0089a04086880c8429b1d97e66398dca2ea1989398e165f38db785f8e740",
+     "boyut": 46098,
+     "duzenlemeTarihi": "2026-12-04",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s09",
+   "kurumId": "plastica",
+   "tur": "Çevre politikası",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s09-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "fba01ce4c07bdc49e738ed46e2250d46415319f70c2c58355849ebe2e3435a3a",
+     "boyut": 45405,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "plastica-s10",
+   "kurumId": "plastica",
+   "tur": "Eğitim katılım kaydı (karartılmış)",
+   "duzenleyen": "Esempio Plastica S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "plastica-s10-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "0fe9f431451f2c92c5d467e3a733ecd47a5099c4bbc3ba69a41d11c166019bc3",
+     "boyut": 45859,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tessile-s01",
+   "kurumId": "tessile",
+   "tur": "Elektrik tüketim dökümü",
+   "duzenleyen": "Esempio Tessile S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "tessile-s01-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "85ab104368e6c53d0974463f2bc607e641022ff2c07204a53cc7c8d7bdeb21c3",
+     "boyut": 45890,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tessile-s03",
+   "kurumId": "tessile",
+   "tur": "Emisyon hesap tablosu",
+   "duzenleyen": "Esempio Tessile S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "tessile-s03-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "6d44f5163109e908382c68932c76000e671510a4be48c5ccfb48a5d9fb9f844d",
+     "boyut": 45790,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tessile-s05",
+   "kurumId": "tessile",
+   "tur": "Atık kayıt formu",
+   "duzenleyen": "Esempio Tessile S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "tessile-s05-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "388442538c382bbfad1411f203bb4b11c2f82b35698c1190be13785d06af3810",
+     "boyut": 45836,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tessile-s06",
+   "kurumId": "tessile",
+   "tur": "Atık teslim belgesi",
+   "duzenleyen": "Esempio Tessile S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "tessile-s06-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "fbe03540544d221f5b46fff641f7692c5b2d73481e5bf5f312d183a3054894ac",
+     "boyut": 45847,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tessile-s07",
+   "kurumId": "tessile",
+   "tur": "Su tüketim dökümü",
+   "duzenleyen": "Esempio Tessile S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "tessile-s07-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "55d4c459ece75491b0f2b694e46953bfa72c86ba3a6f793108b8bc17235baaa8",
+     "boyut": 46038,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tessile-s08",
+   "kurumId": "tessile",
+   "tur": "Su tasarrufu uygulama raporu",
+   "duzenleyen": "Esempio Tessile S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "tessile-s08-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "14eb8e5107d024f3950be1da2ed590d34cfccc3a14f22928d947388deed3cc24",
+     "boyut": 45474,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tessile-s09",
+   "kurumId": "tessile",
+   "tur": "Çevre politikası",
+   "duzenleyen": "Esempio Tessile S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "tessile-s09-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "d24353691d8f8867eee10da0944cc4d6bcbc8cf86b45d8e768231cf677cdd649",
+     "boyut": 45402,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tessile-s10",
+   "kurumId": "tessile",
+   "tur": "Eğitim katılım kaydı (karartılmış)",
+   "duzenleyen": "Esempio Tessile S.r.l.",
+   "surumler": [
+    {
+     "no": 1,
+     "dosyaAdi": "tessile-s10-v1.pdf",
+     "kaynak": "ornek",
+     "sha256": "5ac00f40bd7d4fa2e01d15d5a568d248d828094397607e091d776a8e9ce18574",
+     "boyut": 45851,
+     "duzenlemeTarihi": "2026-01-20",
+     "gecerlilik": "2027-12-31"
+    }
+   ]
+  }
+ ],
+ "incelemeler": [
+  {
+   "beyanId": "metal-2026-S01",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "metal-2026-S03",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "metal-2026-S04",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "metal-2026-S05",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "metal-2026-S06",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "metal-2026-S07",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "metal-2026-S08",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "metal-2026-S09",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "metal-2026-S10",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "ambalaj-2026-S01",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "ambalaj-2026-S02",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "ambalaj-2026-S05",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "ambalaj-2026-S07",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "ambalaj-2026-S08",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "ambalaj-2026-S09",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "elektrik-2026-S01",
+   "surumNo": 1,
+   "karar": "Geri gönderildi",
+   "gerekce": "Belgenin süresi 30.06.2026 tarihinde dolmuş.",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-08T10:15:00.000Z"
+  },
+  {
+   "beyanId": "elektrik-2026-S03",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "elektrik-2026-S04",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "elektrik-2026-S05",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "elektrik-2026-S06",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "elektrik-2026-S07",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "elektrik-2026-S09",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "elektrik-2026-S10",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S01",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S02",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S03",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S04",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S05",
+   "surumNo": 1,
+   "karar": "Geri gönderildi",
+   "gerekce": "Belgede yılın tamamı yok, güncel sürüm gerekli.",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-02T09:30:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S05",
+   "surumNo": 2,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S06",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S07",
+   "surumNo": 1,
+   "karar": "Geri gönderildi",
+   "gerekce": "Belgede yılın tamamı yok, güncel sürüm gerekli.",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-02T09:30:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S09",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "plastica-2026-S10",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "tessile-2026-S01",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "beyanId": "tessile-2026-S09",
+   "surumNo": 1,
+   "karar": "Onaylandı",
+   "gerekce": "",
+   "inceleyen": "Deniz Uzman",
+   "zaman": "2026-12-09T11:00:00.000Z"
+  }
+ ]
+}
