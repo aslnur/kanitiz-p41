@@ -3,7 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState } f
 import { baslangicDurumu, uygula } from "@/lib/kurallar";
 import type { Durum, Eylem, Kullanici } from "@/lib/turler";
 
-// Mock veri katmanı: değişiklikler bu tarayıcıda kalır. Gerçek üründe yerini PostgreSQL alır.
+// Mock veri katmanı: değişiklikler bu tarayıcıda kalır. Gerçek üründe yerini PostgreSQL veritabanı alır.
 const ANAHTAR = "kanit-portali-v1";
 
 function dosyaDeposu(mod: IDBTransactionMode): Promise<IDBObjectStore> {
